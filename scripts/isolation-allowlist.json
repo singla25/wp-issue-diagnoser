@@ -1,0 +1,4 @@
+{
+  "_about": "References from src/plugin-guard to src/frontend that still exist (file -> number of matching lines). Must shrink to {} (see docs/HANDOFF.md). Rewritten by: node scripts/selftest-isolation-static.js --write-allowlist",
+  "allowed": {}
+}

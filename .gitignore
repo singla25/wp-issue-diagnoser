@@ -1,0 +1,32 @@
+node_modules/
+issues/
+sandboxes/
+reports/
+projects/*
+!projects/.gitkeep
+state/
+plugin-guard-reports/
+.env
+*.log
+# real database dumps (the test fixtures are *.sql.txt and stay tracked)
+*.sql
+*.sql.gz
+
+# patterns the source repository had (C1b)
+.env.*
+!.env.example
+reports/*
+projects/*/history/
+data/ocr/*.traineddata
+data/ocr/*.part
+playwright-report/
+test-results/
+coverage/
+dist/
+build/
+.DS_Store
+.nyc_output/
+
+# run logs, the lock file and the optional env.sh of scripts/run-full.sh (never committed); the local settings of Claude Code
+run-logs/
+.claude/settings.local.json
